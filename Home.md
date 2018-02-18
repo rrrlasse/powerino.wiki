@@ -1,4 +1,4 @@
-# Powerino - a $13 bicycle power meter
+# Powerino - a $14 bicycle power meter
 
 ## Shopping list:
 [HX711 ADC (2.87 USD)](https://www.ebay.com/itm/HX711-Dual-channel-24-bit-A-D-Conversion-Weighing-Sensor-Module-Metal-Shied/291836080291?hash=item43f2c930a3:g:mXcAAOSwEK9T6bSp)
@@ -12,6 +12,10 @@
 [5 * 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge/192397434768?hash=item2ccbc7df90:g:PzwAAOSwC8FZbbVI)
 
 [FT232 to upload the Arduino fimware (1.78 USD)](https://www.ebay.com/itm/FT232RL-3-3V-5-5V-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port/381374421597?epid=502148532&hash=item58cbafda5d:g:jk8AAOSwrklVMjIp)
+
+[2 * 10K precision resistors](https://www.ebay.com/itm/1W-Metal-Film-Five-Color-Ring-Resistor-1-10K-Ohm-High-Quality-ROHS/362080146098?hash=item544da892b2:m:mVXNz8Of_n-NrPtXHWifhMw)
+
+Also some kind of 3.6V battery.
 
 ## Schematics:
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
