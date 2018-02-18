@@ -1,5 +1,9 @@
 # Powerino - a $14 bicycle power meter
 
+1. Buy all the stuff from the shopping list below and solder it together
+2. Upload [this program](https://github.com/rrrlasse/Powerino/tree/master/Arduino) to the Arduino
+3. Install [this app](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk) on an Android phone (supports Android 4.1 and later)
+
 ## Shopping list:
 [HX711 ADC (2.87 USD)](https://www.ebay.com/itm/HX711-Dual-channel-24-bit-A-D-Conversion-Weighing-Sensor-Module-Metal-Shied/291836080291?hash=item43f2c930a3:g:mXcAAOSwEK9T6bSp)
 
