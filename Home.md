@@ -1,2 +1,17 @@
-Welcome to the Powerino wiki!
+# Powerino - a $13 bicycle power meter
+
+## Shopping list:
+[HX711 ADC (2.87 USD)](https://www.ebay.com/itm/HX711-Dual-channel-24-bit-A-D-Conversion-Weighing-Sensor-Module-Metal-Shied/291836080291?hash=item43f2c930a3:g:mXcAAOSwEK9T6bSp)
+
+[HC-05 Bluetooth (1.88 USD)](https://www.ebay.com/itm/HC-05-6-Pin-Wireless-Bluetooth-RF-Transceiver-Module-Serial-RS232-For-Arduino/232412681033?epid=2279729584&hash=item361ce01349:g:1ygAAOSwfIxZaIQ7)
+
+[MPU-6050 gyro/accel (1.33 USD)](https://www.ebay.com/itm/MPU-6050-GY-521-6-DOF-Module-3-Axis-Accelerometer-Gyroscope-Module-Arduino/172671513392?hash=item2834063330:g:r~AAAOSwJwpZwNXC)
+
+[Arduino Mini Pro 3.3V (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw)
+
+[5 * 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge/192397434768?hash=item2ccbc7df90:g:PzwAAOSwC8FZbbVI)
+
+[FT232 to upload the Arduino fimware (1.78 USD)](https://www.ebay.com/itm/FT232RL-3-3V-5-5V-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port/381374421597?epid=502148532&hash=item58cbafda5d:g:jk8AAOSwrklVMjIp)
+
+## Schematics:
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
