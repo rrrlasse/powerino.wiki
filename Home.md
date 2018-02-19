@@ -47,7 +47,11 @@ You can plug the 6 pin headers of the FT232 directly into the row of pin holes o
 ## Assembly
 Wire up everything like this:
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
-Here is my own finished result. Note that I attached a 3 wire connector that go to the strain gauges. I do **not** recommend this because it alters the readings if it's touched or moved (the wires carry delicate millivolts) and needs frequent zero calibrations. Instead, create soldered connections all the way to the HX711. If you want to power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that.
+Here is my own finished result. Note that I attached a 3 wire connector that go to the strain gauges. I do **not** recommend this because it alters the readings if it's touched or moved (the wires carry delicate millivolts) and needs frequent zero calibrations. Instead, create soldered connections all the way to the HX711. 
+
+You might also notice that some wires go to the Vcc pin of the Arduino instead of to its RAW pin. I also don't recommend that and I fixed it later. The Vcc pin provides 3.3V through a voltage regulator which isn't sufficient to drive the HC-05 reliably (packet loss, etc) and probably other of the devices also.
+
+If you want the power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that.
 ![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image003.jpg)
 ![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
 
