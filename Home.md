@@ -11,6 +11,7 @@
 * Around 0.08% precision loss per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
 * Precision: No idea. Please contribute.
 * Sampling rate: 40 - 100 depending on settings
+* File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
 
 ## Buying all the stuff
 You will need all the items below. I suggest to verify that their pinouts and descriptions match the schematics in this wiki to avoid confusion.
