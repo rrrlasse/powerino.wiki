@@ -8,7 +8,7 @@
 
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
 * Around 17 hours of battery life on one AA NiMH cell
-* Around 0.1% precision loss per degree celcius change, but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
+* Around 0.08% precision loss per degree celcius change, but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
 * Precision: No idea. Please contribute.
 * Sampling rate: 40 - 100 depending on settings
 
