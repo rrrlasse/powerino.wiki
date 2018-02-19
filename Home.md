@@ -1,5 +1,5 @@
 [UNDER CONSTRUCTION]
-# Powerino - a $14 open source and open hardware bicycle power meter
+# Powerino - a $14 open source/hardware bicycle power meter
 
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="500">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="500">
