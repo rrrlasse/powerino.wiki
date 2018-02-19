@@ -34,7 +34,7 @@ You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, 
 
 ## Configuring the HC-05 to 38400 baudrate
 
-This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://www.instructables.com/id/Modify-The-HC-05-Bluetooth-Module-Defaults-Using-A/). Use 38400 as baudrate.
+This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino). Use 38400 as baudrate.
 
 ## Uploading Arduino program
 
