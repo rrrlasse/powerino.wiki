@@ -1,8 +1,8 @@
 [UNDER CONSTRUCTION]
 # Powerino - a $14 build-yourself bicycle power meter
 
-<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="300">
-<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="300">
+<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="500">
+<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="500">
 
 1. Buy all the stuff from the shopping list below and solder it together
 2. Upload [this program](https://github.com/rrrlasse/Powerino/tree/master/Arduino) to the Arduino
