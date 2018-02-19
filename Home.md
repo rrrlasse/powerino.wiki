@@ -5,7 +5,7 @@
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
 
 ## Specifications
-
+* Left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
 * Around 17 hours of battery life on one AA NiMH cell
 * Around 0.08% precision loss per degree celcius change, but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
