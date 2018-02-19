@@ -75,7 +75,7 @@ If you want to contribute, here's a list of things that could be useful:
 * Making the file log output in a format compatible with all the pedaling/power analysis software that exists
 * The Java application is mostly on the "functional prototype" state. It uses lots of polling rather than events because I'm not very familiar with proper Android development. A rewrite might be needed.
 * Auto calibration at temperature changes (store table of zero points at different temperatures in EEPROM)
-* iOS version
+* iOS version (Android version should probably be re-structured first, to have a nice reference)
 ### Arduino program
 * The delay_idle() method isn't really saving much power because it wakes up every 128 clocks? Make it sleep longer when possible? Expertise needed...
 * I think the MPU 6050 might have a mode where it averages all the values over a period and returns that. That would give much more smooth results. Especially the accelerometer (that indicates the pedal arm position) is so noisey that I couldn't even find much use for it in this project...
