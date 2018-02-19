@@ -32,6 +32,8 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
 
+The power meter uses 38 mA @ 3.6 V. Any voltage you provide which is greater than that will be wasted as heat. I think at most 5V should be safe and not fry any of the parts.
+
 ## Configuring the HC-05 to 38400 baudrate
 
 This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino). Use 38400 as baudrate. It can be a challenge - you might want to search for other guides if it doesn't work out.
