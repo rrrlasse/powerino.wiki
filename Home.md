@@ -1,6 +1,8 @@
 [UNDER CONSTRUCTION]
 # Powerino - a $14 build-yourself bicycle power meter
 
+<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="48" width="48" >
+
 ![Power meter](https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg)
 ![Android app](https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png)
 
