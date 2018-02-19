@@ -65,7 +65,7 @@ It doesn't matter which gauge you conenct to `OUT+` and which you connect to `GN
 Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
 ![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
 
-This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart. I think some large diameter heat shrink wrap could give a water tight setup.
+This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart. I think some large diameter heat shrink wrap over the entire section of the pedal arm could give a water tight setup.
 ![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image010.jpg)
 
 ## Android
