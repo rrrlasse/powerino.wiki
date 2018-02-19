@@ -32,12 +32,12 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
 
+## Assembly
+![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
+![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image003.jpg)
+![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image004.jpg)
+
 2. Glue one strain gauge on to the top side of a pedal arm and one to the bottom side
 2. Upload [this program](https://github.com/rrrlasse/Powerino/tree/master/Arduino) to the Arduino
 3. Install [this app](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk) on an Android phone (click the link from the Phone's browser, navigate to the downloaded file and open it).
-
-## Shopping list:
-
-## Schematics:
-![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
 
