@@ -8,7 +8,7 @@
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
 * Around 17 hours of battery life on one AA NiMH cell
-* Around 0.08% precision loss per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
+* Around 0.08% precision loss per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration.
 * Precision: No idea. Please contribute.
 * Sampling rate: 40 - 100 depending on settings
 * File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
@@ -22,7 +22,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [MPU-6050 gyro/accel (1.33 USD)](https://www.ebay.com/itm/MPU-6050-GY-521-6-DOF-Module-3-Axis-Accelerometer-Gyroscope-Module-Arduino/172671513392?hash=item2834063330:g:r~AAAOSwJwpZwNXC). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
-[Arduino Mini Pro 3.3V (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better battery life.
+[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better battery life.
 
 [5 * 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge/192397434768?hash=item2ccbc7df90:g:PzwAAOSwC8FZbbVI). You will only need two, but I suggest to buy five because these cheap gauges are **extremely** brittle and may break. I recommend buying gauges that have wires pre-attached, because the torque that a thicker soldered-on wire can exert will snap off the soldering pad.
 
@@ -32,12 +32,38 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
 
+## Configuring the HC-05 to 38400 baudrate
+
+This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://www.instructables.com/id/Modify-The-HC-05-Bluetooth-Module-Defaults-Using-A/). Use 38400 as baudrate.
+
+## Uploading Arduino program
+
+Now use the FT232 to upload the program in this repository to the Arduino. You will need to install the correct driver for the FT232 itself, and you will also need the Arduino IDE. Remember to select the correct Arduino version before uploading.
+
+You can plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino (turned such that Vcc goes into Vcc).
+
 ## Assembly
+Wire up everything like this:
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
+Here is my own finished result. Note that I attached a 3 wire connector that go to the strain gauges. I do **not** recommend this because it alters the readings if it's touched or moved (the wires carry delicate millivolts) and needs frequent zero calibrations. Instead, create soldered connections all the way to the HX711. If you want to power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that.
 ![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image003.jpg)
 ![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
 
-2. Glue one strain gauge on to the top side of a pedal arm and one to the bottom side
-2. Upload [this program](https://github.com/rrrlasse/Powerino/tree/master/Arduino) to the Arduino
-3. Install [this app](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk) on an Android phone (click the link from the Phone's browser, navigate to the downloaded file and open it).
+## Strain gauges
+One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible. They must be oriented such that their long side follow the direction of the arm. The wires can either point forwards or backwards, either is fine. Any place is fine (any of the ends or the middle), but just not at the very thickest place because the arm doesn't flex much there.
 
+Use super glue. I think [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s) describes it well. Because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
+
+Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
+![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
+
+This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart.
+![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
+
+## Android
+
+3. From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
+
+Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. If it asks for a pairing password, it's usually **1234**.
+
+After pairing, start the app, swipe to the right to go to settings and do a setup calibration. Happy riding :)
