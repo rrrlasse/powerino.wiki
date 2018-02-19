@@ -58,7 +58,7 @@ Here is a photo of one of my gauges that I covered in some clear epoxy to protec
 ![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
 
 This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart.
-![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
+![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
 
 ## Android
 
