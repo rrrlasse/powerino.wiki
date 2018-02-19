@@ -54,6 +54,8 @@ One gauge must be mounted on the top surface of the pedal arm and one directly b
 
 Use super glue. I think [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s) describes it well. Because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
 
+It doesn't matter which gauge you conenct to `OUT+` and which you connect to `GND`.
+
 Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
 ![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
 
@@ -62,7 +64,7 @@ This is the final result, including a LiPo cell from an old electronical lighter
 
 ## Android
 
-3. From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
+From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
 
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. If it asks for a pairing password, it's usually **1234**.
 
