@@ -3,6 +3,12 @@
 
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
+## Specifications
+* Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
+* Around 17 hours of battery life on one AA NiMH cell
+* Around 0.1% precision loss per degree celcius change, but with fast and simple zero calibration. Auto-correction and/or while-you-bike zero calibration features might come later.
+* Precision: No idea. Please contribute.
+* Sampling rate: 40 - 100 depending on settings
 
 ## Buying all the stuff
 You will need all the items below. I suggest to verify that their pinouts and descriptions match the schematics in this wiki to avoid confusion.
