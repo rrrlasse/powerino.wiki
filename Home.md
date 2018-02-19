@@ -35,7 +35,7 @@ You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, 
 ## Assembly
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
 ![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image003.jpg)
-![Assembly](https://raw.githubusercontent.com/rrrlasse/Powerino/master/Photos/image008.jpg)
+![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
 
 2. Glue one strain gauge on to the top side of a pedal arm and one to the bottom side
 2. Upload [this program](https://github.com/rrrlasse/Powerino/tree/master/Arduino) to the Arduino
