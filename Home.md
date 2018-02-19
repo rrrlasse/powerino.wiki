@@ -34,7 +34,7 @@ You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, 
 
 ## Configuring the HC-05 to 38400 baudrate
 
-This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino). Use 38400 as baudrate.
+This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino). Use 38400 as baudrate. It can be a challenge - you might want to search for other guides if it doesn't work out.
 
 ## Uploading Arduino program
 
@@ -55,10 +55,10 @@ One gauge must be mounted on the top surface of the pedal arm and one directly b
 Use super glue. I think [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s) describes it well. Because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
 
 Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
-![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
+![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
 
 This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart.
-![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
+![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image002.jpg)
 
 ## Android
 
@@ -67,3 +67,15 @@ This is the final result, including a LiPo cell from an old electronical lighter
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. If it asks for a pairing password, it's usually **1234**.
 
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. Happy riding :)
+
+## Contributions
+
+If you want to contribute, here's a list of things that could be useful:
+### Phone application
+* Making the file log output in a format compatible with all the pedaling/power analysis software that exists
+* The Java application is mostly on the "functional prototype" state. It uses lots of polling rather than events because I'm not very familiar with proper Android development. A rewrite might be needed.
+* Auto calibration at temperature changes (store table of zero points at different temperatures in EEPROM)
+* iOS version
+### Arduino program
+* The delay_idle() method isn't really saving much power because it wakes up every 128 clocks? Make it sleep longer when possible? Expertise needed...
+* I think the MPU 6050 might have a mode where it averages all the values over a period and returns that. That would give much more smooth results. Especially the accelerometer (that indicates the pedal arm position) is so noisey that I couldn't even find much use for it in this project...
