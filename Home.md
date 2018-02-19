@@ -22,7 +22,7 @@
 
 [FT232 to upload the Arduino fimware (1.78 USD)](https://www.ebay.com/itm/FT232RL-3-3V-5-5V-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port/381374421597?epid=502148532&hash=item58cbafda5d:g:jk8AAOSwrklVMjIp)
 
-[2 * 10K precision resistors](https://www.ebay.com/itm/1W-Metal-Film-Five-Color-Ring-Resistor-1-10K-Ohm-High-Quality-ROHS/362080146098?hash=item544da892b2:m:mVXNz8Of_n-NrPtXHWifhMw)
+[2 * 10K precision resistors (1.00 USD)](https://www.ebay.com/itm/1W-Metal-Film-Five-Color-Ring-Resistor-1-10K-Ohm-High-Quality-ROHS/362080146098?hash=item544da892b2:m:mVXNz8Of_n-NrPtXHWifhMw)
 
 Also a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries + a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g)
 
