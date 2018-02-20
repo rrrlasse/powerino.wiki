@@ -57,7 +57,7 @@ You might also notice that some wires go to the Vcc pin of the Arduino instead o
 ## Strain gauges
 One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that their long side follow the direction of the arm. The wires can point both forwards or backwards.
 
-Any mounting position is fine, both at the middle or around either end. The gauges will sense how much they are being elongated, and the elongation is due to the stretching of the pedal arm surface as it bends under load. This power meter is sensible down to 10 grams.
+Any mounting position is fine, both at the middle or around either end. The gauges will sense how much they are being elongated, and the elongation is due to the stretching of the pedal arm surface as it bends under load. The resolution is better than 10 grams.
 
 Use super glue. I think [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s) describes it well. Because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
 
