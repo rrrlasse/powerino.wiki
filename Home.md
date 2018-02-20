@@ -61,7 +61,7 @@ Any mounting position is fine, both at the middle or around either end. The gaug
 
 By using these two opposing strain gauges in a half Wheatstone bridge, you get good temperature compensation and a decent absense of parasitic forces.
 
-Use super glue to mount them. I think [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s) describes it well. Because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
+Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). There's no need to sand, and also, because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
 
 It doesn't matter which gauge you conenct to `OUT+` and which you connect to `GND`.
 
