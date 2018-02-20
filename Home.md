@@ -90,3 +90,4 @@ If you want to contribute, here's a list of things that could be useful:
 ### Arduino program
 * The delay_idle() method isn't really saving much power because it wakes up every 128 clocks? Make it sleep longer when possible? Expertise needed...
 * I think the MPU 6050 might have a mode where it averages all the values over a period and returns that. That would give more smooth results. It currently reads 4 values and takes the average (reading more values would decrease sample rate too much).
+* Find a compressed format for the data samples, so that 9600 baudrate is sufficient. Because programming it can be cumbersome.
