@@ -80,6 +80,7 @@ Turn on the Powermeter and pair with it in the Bluetooth settings of your phone.
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. Happy riding :)
 
 ## Random photos
+Torque curve
 ![torque](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
 ## Contributions
 
