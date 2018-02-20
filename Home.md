@@ -3,7 +3,6 @@
 
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
-![](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
 
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
@@ -80,6 +79,8 @@ Turn on the Powermeter and pair with it in the Bluetooth settings of your phone.
 
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. Happy riding :)
 
+## Random photos
+![torque](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
 ## Contributions
 
 If you want to contribute, here's a list of things that could be useful:
