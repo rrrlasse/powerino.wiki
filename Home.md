@@ -4,6 +4,7 @@
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
 ![](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
+
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
