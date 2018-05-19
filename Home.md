@@ -34,10 +34,6 @@ You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, 
 
 The power meter uses 38 mA @ 3.6 V. Any voltage you provide which is greater than that will be wasted as heat. I think at most 5V should be safe and not fry any of the parts.
 
-## Configuring the HC-05 to 38400 baudrate
-
-This is optional but recommended to get 50 - 100 samples/sec. You need to install a small program on the Arduino and follow [this guide.](http://exploreembedded.com/wiki/Setting_up_Bluetooth_HC-05_with_Arduino). Use 38400 as baudrate. It can be a challenge - you might want to search for other guides if it doesn't work out.
-
 ## Uploading Arduino program
 
 Now use the FT232 to upload the program in this repository to the Arduino. You will need to install the correct driver for the FT232 itself, and you will also need the Arduino IDE. Remember to select the correct Arduino version before uploading.
@@ -77,7 +73,7 @@ From your Android phone, download [this apk file](https://github.com/rrrlasse/Po
 
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. If it asks for a pairing password, it's usually **1234**.
 
-After pairing, start the app, swipe to the right to go to settings and do a setup calibration. Happy riding :)
+After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. Happy riding :)
 
 ## Random photos
 Torque curve
