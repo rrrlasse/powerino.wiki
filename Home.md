@@ -62,7 +62,7 @@ By using these two opposing strain gauges in a half Wheatstone bridge, you get g
 
 Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). There's no need to sand, and also, because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
 
-It doesn't matter which gauge you conenct to `OUT+` and which you connect to `GND`.
+It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-`.
 
 Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
 ![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
