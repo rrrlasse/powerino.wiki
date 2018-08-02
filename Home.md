@@ -1,6 +1,5 @@
 # Powerino - a $14 open source/hardware bicycle power meter
-Changelog:
-25-jun-2018: No longer any need to program the Bluetooth module; the default baudrate is sufficient. This saves lots of hassle :)
+25-jun-2018: No longer any need to program the Bluetooth module; default 9600 baudrate is sufficient. This saves lots of hassle :)
 
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
@@ -19,7 +18,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [HX711 ADC](https://www.ebay.com/itm/HX711-Dual-channel-24-bit-A-D-Conversion-Weighing-Sensor-Module-Metal-Shied/291836080291?hash=item43f2c930a3:g:mXcAAOSwEK9T6bSp). I used this red-colored device that comes with a metal shielding that can be attached to reduce interference. Other versions have their `OUT+` pin named `E+`, rightmost `GND` named `E-`, `D0/RX` named `DT` and `CK/TC` named `SCK` and their positions differ from the schematics. These might also be possible to use.
 
-[HC-05 Bluetooth (1.88 USD)](https://www.ebay.com/itm/HC-05-6-Pin-Wireless-Bluetooth-RF-Transceiver-Module-Serial-RS232-For-Arduino/232412681033?epid=2279729584&hash=item361ce01349:g:1ygAAOSwfIxZaIQ7). There are HC-06 versions too and I'm not sure if these are directly compatible. Make sure a small black round button is present - this is needed if you want to program it to a higher baudrate than 9600 to get a higher sampling rate of the power meter.
+[HC-05 Bluetooth (1.88 USD)](https://www.ebay.com/itm/HC-05-6-Pin-Wireless-Bluetooth-RF-Transceiver-Module-Serial-RS232-For-Arduino/232412681033?epid=2279729584&hash=item361ce01349:g:1ygAAOSwfIxZaIQ7). There are HC-06 versions too and I'm not sure if these are directly compatible.
 
 [MPU-6050 gyro/accel (1.33 USD)](https://www.ebay.com/itm/MPU-6050-GY-521-6-DOF-Module-3-Axis-Accelerometer-Gyroscope-Module-Arduino/172671513392?hash=item2834063330:g:r~AAAOSwJwpZwNXC). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
