@@ -1,4 +1,4 @@
-[UNDER CONSTRUCTION]
+[25-jun-2018: No longer any need to program the Bluetooth module; the default baudrate is sufficient. This saves lots of hassle :)]
 # Powerino - a $14 open source/hardware bicycle power meter
 
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/image006.jpg" align="left" height="600">
