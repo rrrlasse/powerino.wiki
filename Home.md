@@ -36,7 +36,9 @@ The power meter uses 38 mA @ 3.6 V. Any voltage you provide which is greater tha
 
 ## Uploading Arduino program
 
-First install the [driver for the FT232](https://cdn.sparkfun.com/assets/learn_tutorials/7/4/CDM21228_Setup.exe) and also install the [Arduino IDE](https://www.arduino.cc/en/Main/Software). Open the Arduino\powermeter\powermeter.ino file from the Arduino IDE and select `Arduino Pro or Pro Mini` as ` Board` and select `Atmega328P (3.3V, 8 MHz)` as `Processor` and then plug the FT232 into an USB port and select the corresponding `Port` by trial-and-error.
+First install the [driver for the FT232](https://cdn.sparkfun.com/assets/learn_tutorials/7/4/CDM21228_Setup.exe) and also install the [Arduino IDE](https://www.arduino.cc/en/Main/Software). 
+
+Now download the [Powerino "firmware"](https://github.com/rrrlasse/powerino/archive/master.zip) and open the Arduino\powermeter\powermeter.ino file from the Arduino IDE. Select `Arduino Pro or Pro Mini` as ` Board` and select `Atmega328P (3.3V, 8 MHz)` as `Processor` and then plug the FT232 into an USB port and select the corresponding `Port` by trial-and-error.
 
 Now plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino, turned such that Vcc goes into Vcc, and exert a little torque to make good contact of all pins, and click `Upload`.
 
