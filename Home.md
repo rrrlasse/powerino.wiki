@@ -72,7 +72,7 @@ It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-
 ## Battery
 I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector. You can also seal the powermeter itself with the shrink wrap that covers various plastic bottles.
 
-<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg" height="600">
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg">
 
 ## Android
 
@@ -84,7 +84,7 @@ Turn on the Powermeter and pair with it in the Bluetooth settings of your phone.
 
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse the direction that the instructions asks you to point the pedal arm (reverse forwards and backwards).
 
-<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg" height="600">
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg">
 
 ## Data logging
 All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
