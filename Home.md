@@ -89,22 +89,25 @@ After pairing, start the app, swipe to the right to go to settings and do a setu
 ## Data logging
 All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
 
-> # See trip summary at the bottom of this file.
-> #
-> # time, watt, cadence, torque, pedal position, speed
+```
+# See trip summary at the bottom of this file.
+#
+# time, watt, cadence, torque, pedal position, speed
 
-> 0	0.00	0.00	0.00	-5883	-3.60
-> 18	175	-45.7	-18.3	2767	-3.60
-> 217	262	-66.4	-18.8	-4946	-3.60
-> ...
-> 20314	-0.03	0.30	-0.53	-3662	-3.60
-> 20338	-0.05	0.45	-0.52	-3019	-3.60
-> 20363	-0.06	0.51	-0.54	-3403	-3.60
-> # kcal = 0.35
-> # metabolic kcal = 1.50
-> # average trip wattage = 62.9
+0	201	75.5	70.3	765	9.70
+18	202	75.7	70.4	800	9.70
+217	199	75.4	70.0	804	9.70
+...
+20314	100	60.3	9.32	-242	3.60
+20338	98.5	61.0	9.30	-247	3.60
+20363	100	60.3	9.31	-279	3.60
+# kcal = 0.35
+# metabolic kcal = 4.07
+# average trip wattage = 200
+```
 
 Using [Sigview](https://www.sigview.com/download.htm) you can easily plot a file as graph:
+
 ![torque](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
 ## Contributions
 
