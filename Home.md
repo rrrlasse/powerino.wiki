@@ -89,6 +89,7 @@ After pairing, start the app, swipe to the right to go to settings and do a setu
 ## Data logging
 All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
 
+
 `# See trip summary at the bottom of this file.`
 `#`
 `# time, watt, cadence, torque, pedal position, speed`
