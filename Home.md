@@ -105,6 +105,7 @@ All raw data during a ride will be saved in the Documents folder of your phone w
 # metabolic kcal = 4.07
 # average trip wattage = 200
 ```
+Time is in milliseconds, cadence is in RPM, torque is in Nm, speed is in m/s. Pedal position is the component of gravity that is directed along the pedal arm (and is very noisy and not used in any calculations yet).
 
 Using [Sigview](https://www.sigview.com/download.htm) you can easily plot a file as graph:
 
