@@ -42,18 +42,19 @@ Now download the [Powerino "firmware"](https://github.com/rrrlasse/powerino/arch
 
 Now plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino, turned such that Vcc goes into Vcc, and exert a little torque to make good contact of all pins, and click `Upload`.
 
+![FT232](https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg)
+
 ## Assembly
 Wire up everything like this:
 ![Schematics](https://github.com/rrrlasse/Powerino/blob/master/paintnet.jpg)
 
 Other versions of the HX711 ADC have their OUT+ pin named E+, rightmost GND named E-, D0/RX named DT and CK/TC named SCK and their positions differ from the schematics.
 
-Here is my own finished result. Note that I attached a 3 wire connector that go to the strain gauges. I do **not** recommend this because it alters the readings if it's touched or moved (the wires carry delicate millivolts) and needs frequent zero calibrations. Instead, create soldered connections all the way to the HX711. If you want the power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that.
+The connections between the gauges and HX711 must be soldered (the wires carry delicate millivolts), so if you want the power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that. The Android app supports that you can switch between two bikes.
 
-You might also notice that some wires go to the Vcc pin of the Arduino instead of to its RAW pin. I also don't recommend that and I fixed it later. The Vcc pin provides 3.3V through a voltage regulator which isn't sufficient to drive the HC-05 reliably (packet loss, etc) and probably other of the devices also.
+It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of the Arduino and not to the Vcc pin because the Vcc pin only provides 3.3 V which is too little for the required 3.6 V of the Bluetooth module.
 
-![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image003.jpg)
-![Assembly](https://github.com/rrrlasse/Powerino/blob/master/Photos/image009.jpg)
+![Assembled](https://github.com/rrrlasse/Powerino/blob/master/Photos/2.jpg)
 
 ## Strain gauges
 One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that their long side follow the direction of the arm. The wires can point both forwards or backwards.
@@ -62,23 +63,26 @@ Any mounting position is fine, both at the middle or around either end. The gaug
 
 By using these two opposing strain gauges in a half Wheatstone bridge, you get good temperature compensation and a decent absense of parasitic forces.
 
-Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). There's no need to sand, and also, because the cheap gauges are so brittle, I suggest to just trim off excessive tape at the end and not attempt to peel it off the gauge itself. More expensive branded gauges are robust and can handle it fine.
+Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). Because the cheap non-branded gauges are so brittle, don't attempt to peel off the tape at the end. Just trim off some of the excess instead.
 
 It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-`.
 
-Here is a photo of one of my gauges that I covered in some clear epoxy to protect it after the super glue had dried. 
-![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image005.jpg)
+![Strain gauges](https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg)
 
-This is the final result, including a LiPo cell from an old electronical lighter. I also wrapped all the hardware units in multiple layers of transparent tape to protect everything from breaking apart. I think some large diameter heat shrink wrap over the entire section of the pedal arm could give a water tight setup.
-![Gauge](https://github.com/rrrlasse/Powerino/blob/master/Photos/image010.jpg)
+## Battery
+I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector.
+
+![Battery](https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg)
 
 ## Android
 
 From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
 
-Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. If it asks for a pairing password, it's usually **1234**.
+Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. Its name is most likely **HC-05** and if it asks for a pairing password, it's usually **1234**.
 
-After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. Happy riding :)
+After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer:
+
+![Calibrating](https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg)
 
 ## Random photos
 Torque curve
