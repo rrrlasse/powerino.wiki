@@ -1,7 +1,7 @@
 # Powerino - a $14 open source/hardware bicycle power meter
 25-jun-2018: No longer any need to program the Bluetooth module; default 9600 baudrate is sufficient. This saves lots of hassle :)
 
-<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" align="left" height="600">
+<img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
 
 ## Specifications
@@ -42,7 +42,7 @@ Now download the [Powerino "firmware"](https://github.com/rrrlasse/powerino/arch
 
 Now plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino, turned such that Vcc goes into Vcc, and exert a little torque to make good contact of all pins, and click `Upload`.
 
-![FT232](https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg" height="600">
 
 ## Assembly
 Wire up everything like this:
@@ -67,12 +67,12 @@ Use super glue and tape to mount them like in [this video](https://www.youtube.c
 
 It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-`.
 
-![Strain gauges](https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg" height="600">
 
 ## Battery
 I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector. You can also seal the powermeter itself with the shrink wrap that covers various plastic bottles.
 
-![Battery](https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg" height="600">
 
 ## Android
 
@@ -84,7 +84,7 @@ Turn on the Powermeter and pair with it in the Bluetooth settings of your phone.
 
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse the direction that the instructions asks you to point the pedal arm (reverse forwards and backwards).
 
-![Calibrating](https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg" height="600">
 
 ## Data logging
 All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
@@ -109,21 +109,24 @@ Time is in milliseconds, cadence is in RPM, torque is in Nm, speed is in m/s. Pe
 
 Using [Sigview](https://www.sigview.com/download.htm) you can easily plot a file as graph:
 
-![torque](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png">
 
 ## Terminal
 If you download `Serial Bluetooth Terminal` from the Android store and connect to the powermeter, you can send the letter **c** to make it show live data:
 
-![Terminal](https://github.com/rrrlasse/Powerino/blob/master/Photos/screen.jpg)
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/screenshot.jpg" height="600">
 
 Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
 
-`s`: Show Vcc voltage and temperature. Note that Vcc will be around 3.3 V until the battery/RAW pin goes below that.
-`p _y g_`: Put the Arduino in power saving sleep for _g_ milliseconds after having read the strain gauges. Limit reading the gyro to at most once every _y_ milliseconds. Example: `p 0 10` (which is default)
-`y _n_`: When reading the gyro, read _n_ values and use the average to calculate RPM. Higher value increases precision but decreases sample rate. Example: `y 4` (which is default).
-p 0 0: Maximum sample rate at the cost of battery life
-`er _a n_` Print _n_ bytes of EPROM, starting at address _a_. Example: `er 0 10`
-`ew _a n_ _b1_ _b2_ _b3_...` Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
+**`s`**: Show Vcc voltage and temperature. Note that Vcc will be around 3.3 V until the battery/RAW pin goes below that.
+
+**`p` _y g_**: Put the Arduino in power saving sleep for _g_ milliseconds after having read the strain gauges. Limit reading the gyro to at most once every _y_ milliseconds. Example: `p 0 10` (which is default)
+
+**`y` _n_**: When reading the gyro, read _n_ values and use the average to calculate RPM. Higher value increases precision but decreases sample rate. Example: `y 4` (which is default).
+
+**`er` _a n_**: Print _n_ bytes of EPROM, starting at address _a_. Example: `er 0 10`
+
+**`ew` _a n_ _b1_ _b2_ _b3_...**: Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
 
