@@ -42,7 +42,7 @@ Now download the [Powerino "firmware"](https://github.com/rrrlasse/powerino/arch
 
 Now plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino, turned such that Vcc goes into Vcc, and exert a little torque to make good contact of all pins, and click `Upload`.
 
-<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg" width="600">
+<img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg">
 
 ## Assembly
 Wire up everything like this:
