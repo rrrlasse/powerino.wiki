@@ -110,6 +110,23 @@ Time is in milliseconds, cadence is in RPM, torque is in Nm, speed is in m/s. Pe
 Using [Sigview](https://www.sigview.com/download.htm) you can easily plot a file as graph:
 
 ![torque](https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png)
+
+## Terminal
+If you download `Serial Bluetooth Terminal` from the Android store and connect to the powermeter, you can send the letter **c** to make it show live data:
+
+![Terminal](https://github.com/rrrlasse/Powerino/blob/master/Photos/screen.jpg)
+
+Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
+
+`s`: Show Vcc voltage and temperature. Note that Vcc will be around 3.3 V until the battery/RAW pin goes below that.
+`p _y g_`: Put the Arduino in power saving sleep for _g_ milliseconds after having read the strain gauges. Limit reading the gyro to at most once every _y_ milliseconds. Example: `p 0 10` (which is default)
+`y _n_`: When reading the gyro, read _n_ values and use the average to calculate RPM. Higher value increases precision but decreases sample rate. Example: `y 4` (which is default).
+p 0 0: Maximum sample rate at the cost of battery life
+`er _a n_` Print _n_ bytes of EPROM, starting at address _a_. Example: `er 0 10`
+`ew _a n_ _b1_ _b2_ _b3_...` Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
+
+All settings are restored to defaults when power is turned off, except data written to EPROM.
+
 ## Contributions
 
 If you want to contribute, here's a list of things that could be useful:
