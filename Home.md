@@ -42,7 +42,7 @@ Now download the [Powerino "firmware"](https://github.com/rrrlasse/powerino/arch
 
 Now plug the 6 pin headers of the FT232 directly into the row of pin holes on the end of the Arduino, turned such that Vcc goes into Vcc, and exert a little torque to make good contact of all pins, and click `Upload`.
 
-![FT232](https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg)
+![FT232](https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg)
 
 ## Assembly
 Wire up everything like this:
@@ -54,7 +54,7 @@ The connections between the gauges and HX711 must be soldered (the wires carry d
 
 It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of the Arduino and not to the Vcc pin because the Vcc pin only provides 3.3 V which is too little for the required 3.6 V of the Bluetooth module.
 
-![Assembled](https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg)
+![Assembled](https://github.com/rrrlasse/Powerino/blob/master/Photos/2.jpg)
 
 ## Strain gauges
 One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that their long side follow the direction of the arm. The wires can point both forwards or backwards.
