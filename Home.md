@@ -7,11 +7,11 @@
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
-* Around 17 hours of battery life on one AA NiMH cell
 * Around 0.08% wattage drift per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration.
 * Precision: No idea. Please contribute.
 * Sampling rate: 40 - 100 depending on settings
 * File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
+* 35 mA at 3.6 V
 
 ## Buying all the stuff
 You will need all the items below. I suggest to verify that their pinouts and descriptions match the schematics in this wiki to avoid confusion.
@@ -70,7 +70,7 @@ It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-
 ![Strain gauges](https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg)
 
 ## Battery
-I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector.
+I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector. You can also seal the powermeter itself with the shrink wrap that covers various plastic bottles.
 
 ![Battery](https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg)
 
@@ -79,6 +79,8 @@ I used three NiMH cells in serial which are stored inside the hollow crank and c
 From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
 
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. Its name is most likely **HC-05** and if it asks for a pairing password, it's usually **1234**.
+
+## Calibration
 
 After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse the direction that the instructions asks you to point the pedal arm (reverse forwards and backwards).
 
