@@ -80,7 +80,7 @@ From your Android phone, download [this apk file](https://github.com/rrrlasse/Po
 
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. Its name is most likely **HC-05** and if it asks for a pairing password, it's usually **1234**.
 
-After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer:
+After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse the direction that the instructions asks you to point the pedal arm (forwards and backwards).
 
 ![Calibrating](https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg)
 
