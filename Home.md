@@ -82,9 +82,11 @@ Turn on the Powermeter and pair with it in the Bluetooth settings of your phone.
 
 ## Calibration
 
-After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse the direction that the instructions asks you to point the pedal arm (reverse forwards and backwards). The "Forwards with weight" calibration step is shown below.
+After pairing, start the app, swipe to the right to go to settings and do a setup calibration. You will need a weight of some kilograms to hang on the pedal for this step. I'm using big a hammer. Note that you can turn the bike upside down during the calibration steps - just reverse "forwards" and "backwards" in the calibration instructions. The "Forwards with weight" step is shown below.
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/5.jpg">
+
+All calibration data is stored in the Arduino EEPROM so that you can switch phone or reinstall the app without having to calibrate again.
 
 ## Data logging
 All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
