@@ -22,7 +22,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [MPU-6050 gyro/accel (1.33 USD)](https://www.ebay.com/itm/MPU-6050-GY-521-6-DOF-Module-3-Axis-Accelerometer-Gyroscope-Module-Arduino/172671513392?hash=item2834063330:g:r~AAAOSwJwpZwNXC). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
-[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better battery life.
+[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better life.
 
 [Five 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge/192397434768?hash=item2ccbc7df90:g:PzwAAOSwC8FZbbVI). You will only need two, but I suggest to buy five because these cheap gauges are **extremely** brittle and may break. I recommend buying gauges that have wires pre-attached, because the torque that a thicker soldered-on wire can exert will snap off the soldering pad.
 
@@ -32,7 +32,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
 
-The power meter uses 38 mA @ 3.6 V. Any voltage you provide which is greater than that will be wasted as heat. I think at most 5V should be safe and not fry any of the parts.
+The power meter uses 52 mA @ 3.6 V. Any voltage you provide which is greater than that will be wasted as heat. I think at most 5V should be safe and not fry any of the parts.
 
 ## Uploading Arduino program
 
