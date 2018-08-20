@@ -17,7 +17,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [HC-05 Bluetooth (1.88 USD)](https://www.ebay.com/itm/HC-05-6-Pin-Wireless-Bluetooth-RF-Transceiver-Module-Serial-RS232-For-Arduino/232412681033?epid=2279729584&hash=item361ce01349:g:1ygAAOSwfIxZaIQ7). There are HC-06 versions too and I'm not sure if these are directly compatible.
 
-[MPU-6050 gyro/accel (1.33 USD)](https://www.ebay.com/itm/MPU-6050-GY-521-6-DOF-Module-3-Axis-Accelerometer-Gyroscope-Module-Arduino/172671513392?hash=item2834063330:g:r~AAAOSwJwpZwNXC). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
+[MPU-6050 gyro/accel (0.99 USD)](https://www.ebay.com/itm/MPU-6050-6-DOF-3-Axis-Accelerometer-Gyroscope-Sensor-Module-GY-521-for-Arduino/253770567385?epid=21020718351&hash=item3b15e78ed9%3Ag%3AWYcAAOSwxXRbVTz5&LH_BIN=1). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
 [Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/1pc-PRO-MINI-ATMEGE168-Pro-Mini-168-Mini-ATMEGA168-3-3V-8MHz-for-Arduino-New/201411086565?hash=item2ee50948e5:g:NRUAAOSw~gRV1TEw). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better life.
 
