@@ -57,7 +57,7 @@ It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of 
 ## Strain gauges
 One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that their long side follow the direction of the arm. The wires can point both forwards or backwards.
 
-Any mounting position is fine, both at the middle or around either end. The gauges will sense how much they are being elongated, and the elongation is due to the stretching of the pedal arm surface as it bends under load. The resolution (due to noise-to-signal ratio) is better than 10 grams if averaging over 40 samples, which I find quite impressive.
+Any mounting position is fine, both at the middle or around either end. The gauges will sense how much they are being elongated, and the elongation is due to the stretching of the pedal arm surface as it bends under load. The resolution (due to noise-to-signal ratio) is better than 10 grams if averaging over 43 samples, like shown on the Android screen.
 
 By using these two opposing strain gauges in a half Wheatstone bridge, you get good temperature compensation and a decent absense of parasitic forces.
 
