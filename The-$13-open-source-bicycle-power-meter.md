@@ -86,11 +86,9 @@ After pairing, start the app, swipe to the right to go to settings and do a setu
 All calibration data is stored in the Arduino EEPROM so that you can switch phone or reinstall the app without having to calibrate again.
 
 ## Data logging
-All raw data during a ride will be saved in the Documents folder of your phone with filenames `Powermeter <date>_<time>.txt`. They look like this:
+All raw data during a ride will be saved in the Documents folder in two files: `Powermeter <date>_<time>.txt` which contains raw data received from the Bluetooth module, and `Powermeter <date>_<time>_simple.txt` which contains all the data fields that are visible on the user screen. The simple file doesn't need much explanation, it contains one line for each second. The raw file looks like this:
 
 ```
-# See trip summary at the bottom of this file.
-#
 # time, watt, cadence, torque, pedal position, speed
 
 0	201	75.5	70.3	765	9.70
