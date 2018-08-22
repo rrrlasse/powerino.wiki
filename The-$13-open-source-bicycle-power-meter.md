@@ -86,7 +86,7 @@ After pairing, start the app, swipe to the right to go to settings and do a setu
 All calibration data is stored in the Arduino EEPROM so that you can switch phone or reinstall the app without having to calibrate again.
 
 ## Data logging
-All raw data during a ride will be saved in the Documents folder in two files: `Powermeter <date>_<time>.txt` which contains raw data received from the Bluetooth module, and `Powermeter <date>_<time>_simple.txt` which contains all the data fields that are visible on the user screen. The simple file doesn't need much explanation, it contains one line for each second. The raw file looks like this:
+All raw data during a ride will be saved in the Documents folder in two files: `Powermeter <date>_<time>.txt` which contains raw data received from the Bluetooth module, and `Powermeter <date>_<time>_simple.txt` which contains all the data fields that are visible on the user screen. The simple file doesn't need much explanation, it contains one line for each second, plus a summary at the bottom with total kcalories, etc. The raw file looks like this:
 
 ```
 # time, watt, cadence, torque, pedal position, speed
@@ -98,9 +98,6 @@ All raw data during a ride will be saved in the Documents folder in two files: `
 20314	100	60.3	9.32	-242	3.60
 20338	98.5	61.0	9.30	-247	3.60
 20363	100	60.3	9.31	-279	3.60
-# kcal = 0.35
-# metabolic kcal = 4.07
-# average trip wattage = 200
 ```
 Time is in milliseconds, cadence is in RPM, torque is in Nm, speed is in m/s. Pedal position is the component of gravity that is directed along the pedal arm (and is very noisy and not used in any calculations yet).
 
