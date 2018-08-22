@@ -127,7 +127,7 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
 
 ## Advanced
-You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA.
+You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA. After programming it you need to recompile the Arduino project with the `//const int btrate = 38400;` line enabled in the `powermeter.ino` file.
 
 If you want to measure measure both pedal arms you will need a second HX-711 module; even though it is dual-channel, it takes some 100 ms to switch channel (you may poll it earlier but get random values until it has stabilized) which would decrease the sample rate too much.
 
