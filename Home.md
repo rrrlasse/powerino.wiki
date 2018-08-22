@@ -6,7 +6,7 @@
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
 * Around 0.08% wattage drift per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration.
 * Precision: No idea. Please contribute.
-* Sampling rate: 40 - 100 depending on settings
+* Sampling rate: 40 / second (up to 100 with some tweaking)
 * File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
 * 52 mA at 3.6 V (15 hours on three 800 mAh AAA NiMH batteries in serial, for example inside a hollow crank)
 
