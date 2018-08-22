@@ -8,7 +8,7 @@
 * Precision: No idea. Please contribute.
 * Sampling rate: 43 / second (up to 100 with some tweaking)
 * File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
-* 52 mA at 3.6 V (15 hours on three 800 mAh AAA NiMH batteries in serial, for example inside a hollow crank)
+* 52 mA at 3.6 V (50 hours on a 2600 mAh 18650 lithium-ion battery, or 15 hours on three 800 mAh AAA NiMH batteries in serial, for example inside a hollow crank)
 
 ## Buying all the stuff
 You will need all the items below. I suggest to verify that their pinouts and descriptions match the schematics in this wiki to avoid confusion.
