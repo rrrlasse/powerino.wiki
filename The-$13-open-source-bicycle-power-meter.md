@@ -86,7 +86,9 @@ After pairing, start the app, swipe to the right to go to settings and do a setu
 All calibration data is stored in the Arduino EEPROM so that you can switch phone or reinstall the app without having to calibrate again.
 
 ## Data logging
-All raw data during a ride will be saved in the Documents folder in two files: `Powermeter <date>_<time>.txt` which contains raw data received from the Bluetooth module, and `Powermeter <date>_<time>_simple.txt` which contains all the data fields that are visible on the user screen. The simple file doesn't need much explanation, it contains one line for each second, plus a summary at the bottom with total kcalories, etc. The raw file looks like this:
+All raw data during a ride will be saved in the Documents folder in two files: `Powermeter <date>_<time>.txt` which contains raw data received from the Bluetooth module, and `Powermeter <date>_<time>_simple.txt` which contains all the data fields that are visible on the user screen.
+
+The simple file doesn't need much explanation, it contains one line for each second, plus a summary at the bottom with total kcalories, etc. The raw file contains around 43 lines per second and looks like this:
 
 ```
 # time, watt, cadence, torque, pedal position, speed
@@ -123,6 +125,11 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 **`ew` _a n_ _b1_ _b2_ _b3_...**: Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
+
+## Advanced
+You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA.
+
+If you want to measure measure both pedal arms you will need a second HX-711 module; even though it is dual-channel, it takes some 100 ms to switch channel (you may poll it earlier but get random values until it has stabilized) which would decrease the sample rate too much.
 
 ## Contributions
 
