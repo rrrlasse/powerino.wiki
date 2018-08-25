@@ -42,7 +42,7 @@ Now plug the 6 pin headers of the FT232 directly into the row of pin holes on th
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/3.jpg">
 
-If everything succeeded, the program will make the Arduino flash its green LED eight times each time you power it on (supply 3.3 - 5V to its RAW and GND pins). If it only flashes a single time or not at all, something failed.
+If everything succeeded, the program will make the Arduino flash its green LED light fast eight times each time you power it on (supply 3.3 - 5V to its RAW and GND pins). If it only flashes a single time or not at all, something failed.
 
 ## Assembly
 Wire up everything like this:
