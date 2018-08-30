@@ -1,13 +1,13 @@
 # The $13 open source/hardware DIY bicycle power meter
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
-
+[Update 30. aug. 2018: Now with 56 samples/s. You need to both update the Android app and Arduino program.]
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
 * Around 0.08% wattage drift per degree celcius change (tested on Shimano 105), but with fast and simple zero calibration.
 * Precision: No idea. Please contribute.
-* Sampling rate: 43 / second (up to 100 with some tweaking)
+* Sampling rate: 56 / second (up to 100 with some tweaking)
 * File logging of speed (GPS based), watt, torque, RPM and pedal position at full sampling rate
 * 52 mA at 3.6 V (50 hours on a 2600 mAh 18650 lithium-ion battery, or 15 hours on three 800 mAh AAA NiMH batteries in serial, for example inside a hollow crank)
 
