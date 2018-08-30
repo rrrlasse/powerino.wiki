@@ -1,7 +1,8 @@
 # The $13 open source/hardware DIY bicycle power meter
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
-[Update 30. aug. 2018: Now with 56 samples/s. You need to both update the Android app and Arduino program.]
+
+**Update 30. aug. 2018: Now with 56 samples/s. You need to both update the Android app and the Arduino**
 
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
