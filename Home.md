@@ -2,6 +2,7 @@
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
 [Update 30. aug. 2018: Now with 56 samples/s. You need to both update the Android app and Arduino program.]
+
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
