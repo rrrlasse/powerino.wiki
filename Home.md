@@ -28,7 +28,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [FT232 to upload the Arduino program (1.78 USD)](https://www.ebay.com/itm/FT232RL-3-3V-5-5V-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port/381374421597?epid=502148532&hash=item58cbafda5d:g:jk8AAOSwrklVMjIp). Many versions have a mini USB port instead of micro USB, just be aware if you don't have a mini USB cable around.
 
-[Two 10K 1% resistors (1.00 USD)](https://www.ebay.com/itm/100pcs-1-4w-Watt-10K-ohm-10Kohm-Metal-Film-Resistor-0-25W-1/371533041494?epid=502332054&hash=item5681184f56:g:EA8AAOSwoydWmLx9). Any other identical pair of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
+[Four 10K 1% resistors (1.00 USD)](https://www.ebay.com/itm/100pcs-1-4w-Watt-10K-ohm-10Kohm-Metal-Film-Resistor-0-25W-1/371533041494?epid=502332054&hash=item5681184f56:g:EA8AAOSwoydWmLx9). Any other identical set of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
 
