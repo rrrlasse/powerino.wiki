@@ -67,7 +67,7 @@ By using these two opposing strain gauges in a half Wheatstone bridge, you get g
 
 Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). Because the cheap non-branded gauges are so brittle, don't attempt to peel off the tape at the end. Just trim off some of the excess instead.
 
-It doesn't matter which gauge you conenct to `OUT+` and which you connect to `B-`.
+It doesn't matter which gauge you glue to the top or which you glue to the bottom.
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg" height="600">
 
