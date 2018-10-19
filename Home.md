@@ -80,6 +80,8 @@ I used three NiMH cells in serial which are stored inside the hollow crank and c
 
 From your Android phone, download [this apk file](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk). If it doesn't install automatically after downloading, then try and navigate to the downloaded file and open it.
 
+[Previous stable version, if above version has bugs](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug-old.apk)
+
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. Its name is most likely **HC-05** and if it asks for a pairing password, it's usually **1234**.
 
 ## Calibration
