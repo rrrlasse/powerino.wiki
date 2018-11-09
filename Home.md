@@ -30,7 +30,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [Four 10K 1% resistors (1.00 USD)](https://www.ebay.com/itm/100pcs-1-4w-Watt-10K-ohm-10Kohm-Metal-Film-Resistor-0-25W-1/371533041494?epid=502332054&hash=item5681184f56:g:EA8AAOSwoydWmLx9). Any other identical set of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
 
-You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series. The power meter uses 52 mA @ 3.6 V and any voltage you provide which is greater than that will be wasted as heat.
+You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series. The power meter uses 52 mA @ 3.6 V which is the minimum required voltage.
 
 ## Uploading Arduino program
 
