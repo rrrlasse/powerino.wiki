@@ -70,7 +70,7 @@ It doesn't matter which gauge you glue to the top or which you glue to the botto
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg" height="600">
 
 ## Battery
-I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector. You can also seal the powermeter itself with the shrink wrap that covers various plastic bottles.
+I used three NiMH cells in serial which are stored inside the hollow crank and connects through a water tight audio jack connector which I also used for charging by simply connecting it directly to a 5 V USB charger for a few hours - do this at your own risk, though, I don't recommend it as they could explode, etc! :) I also sealed the powermeter itself with the shrink wrap that covers various plastic bottles.
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/1.jpg">
 
