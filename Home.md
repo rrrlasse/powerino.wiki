@@ -2,7 +2,7 @@
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/6.jpg" height="600">
 <img src="https://github.com/rrrlasse/Powerino/raw/master/Photos/shot_2018-02-19_00-53-02.png" height="600">
 
-**Update 30. aug. 2018: Now with 56 samples/s. You need to both update both the Android app and upload the new Arduino program**
+**Update 30. aug. 2018: Now with 56 samples/s. You need to update both the Android app and upload the new Arduino program**
 
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
@@ -22,7 +22,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [MPU-6050 gyro/accel (0.99 USD)](https://www.ebay.com/itm/MPU-6050-6-DOF-3-Axis-Accelerometer-Gyroscope-Sensor-Module-GY-521-for-Arduino/253770567385?epid=21020718351&hash=item3b15e78ed9%3Ag%3AWYcAAOSwxXRbVTz5&LH_BIN=1). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
-[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/NEW-Pro-Mini-ATMEGA328P-5V-16M-3-3V-8M-Optional-Arduino-PRO-mini-Compatible/192260205251?hash=item2cc399eac3:m:mH2cZSIMwsJq0brx-4Y9d2w). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V, to get better life.
+[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/NEW-Pro-Mini-ATMEGA328P-5V-16M-3-3V-8M-Optional-Arduino-PRO-mini-Compatible/192260205251?hash=item2cc399eac3:m:mH2cZSIMwsJq0brx-4Y9d2w). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V to get more battery options and better battery life.
 
 [Five 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge-FT/142553091264?hash=item2130d38cc0:g:hZwAAOSwFM1ZccZV:rk:3:pf:0). You will only need two, but I suggest to buy five because these cheap gauges are **extremely** brittle and may break. I recommend buying gauges that have wires pre-attached, because the torque that a thicker soldered-on wire can exert will snap off the soldering pad.
 
@@ -30,9 +30,7 @@ You will need all the items below. I suggest to verify that their pinouts and de
 
 [Four 10K 1% resistors (1.00 USD)](https://www.ebay.com/itm/100pcs-1-4w-Watt-10K-ohm-10Kohm-Metal-Film-Resistor-0-25W-1/371533041494?epid=502332054&hash=item5681184f56:g:EA8AAOSwoydWmLx9). Any other identical set of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
 
-You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series, or 1-2 NiMH batteries attached to a [3.6V DC boost converter](https://www.ebay.com/itm/BL8530-BL8531-DC-DC-Step-Up-Boost-Module-0-8-3-4V-5V-6V-To-3-6V-Power-Supply/122272975978?hash=item1c78098c6a:m:mf3EDpWkRXA5Q8aOcs8pd3g). One AA NiMH battery inside a hollow crank set will give an OK battery life.
-
-The power meter uses 52 mA @ 3.6 V. Any voltage you provide which is greater than that will be wasted as heat. I think at most 5V should be safe and not fry any of the parts.
+You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series. The power meter uses 52 mA @ 3.6 V and any voltage you provide which is greater than that will be wasted as heat.
 
 ## Uploading Arduino program
 
