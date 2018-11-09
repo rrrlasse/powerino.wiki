@@ -57,7 +57,7 @@ It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of 
 ![Assembled](https://github.com/rrrlasse/Powerino/blob/master/Photos/2.jpg)
 
 ## Strain gauges
-One gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that their long side follow the direction of the arm. The wires can point both forwards or backwards.
+With the left pedal arm pointing horizontally on the bike, one gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that they follow the direction of the arm. The wires can point either both forwards or backwards, chose whatever direction gives the best cable wiring.
 
 Any mounting position is fine, both at the middle or around either end. The gauges will sense how much they are being elongated, and the elongation is due to the stretching of the pedal arm surface as it bends under load. The resolution (due to noise-to-signal ratio) is better than 10 grams if averaging over 56 samples like shown in the "kg" field on the Android screen.
 
@@ -65,7 +65,7 @@ By using these two opposing strain gauges in a half Wheatstone bridge, you get g
 
 Use super glue and tape to mount them like in [this video](https://www.youtube.com/watch?v=uQWfNc24Ehc&t=346s). Because the cheap non-branded gauges are so brittle, don't attempt to peel off the tape at the end. Just trim off some of the excess instead.
 
-It doesn't matter which gauge you glue to the top or which you glue to the bottom - chose whatever combination gives the neatest cable wiring.
+It doesn't matter which gauge you glue to the top or which you glue to the bottom - chose whatever combination gives the best cable wiring.
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/4.jpg" height="600">
 
