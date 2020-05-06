@@ -56,6 +56,8 @@ It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of 
 
 ![Assembled](https://github.com/rrrlasse/Powerino/blob/master/Photos/2.jpg)
 
+On the above photo, the two resistors that are connected to the Arduino are missing. These two are actually optional - they are only for measuring and displaying the battery voltage on the Android display.
+
 ## Strain gauges
 With the left pedal arm pointing horizontally on the bike, one gauge must be mounted on the top surface of the pedal arm and one directly beneath it on the bottom side. Find a spot which is as flat as possible and orient them such that they follow the direction of the arm. The wires can point either both forwards or backwards, chose whatever direction gives the best cable wiring.
 
