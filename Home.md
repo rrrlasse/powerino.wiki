@@ -16,19 +16,19 @@
 ## Buying all the stuff
 You will need all the items below. I suggest to verify that their pinouts and descriptions match the schematics in this wiki to avoid confusion.
 
-[HX711 ADC](https://www.ebay.com/itm/HX711-Dual-channel-24-bit-A-D-Conversion-Weighing-Sensor-Module-Metal-Shied/291836080291?hash=item43f2c930a3:g:mXcAAOSwEK9T6bSp). I used this red-colored device that comes with a metal shielding that can be attached to reduce interference. Other versions have their `OUT+` pin named `E+`, rightmost `GND` named `E-`, `D0/RX` named `DT` and `CK/TC` named `SCK` and their positions differ from the schematics. These might also be possible to use.
+[HX711 ADC](https://www.ebay.co.uk/itm/Weighing-Sensor-AD-Module-Dual-Channel-24-bit-A-D-Conversion-HX711-Shieding/193482705405?hash=item2d0c77c9fd:g:A~QAAOSwh5NezMZC). I used this red-colored device that comes with a metal shielding that can be attached to reduce interference. Other versions have their `OUT+` pin named `E+`, rightmost `GND` named `E-`, `D0/RX` named `DT` and `CK/TC` named `SCK` and their positions differ from the schematics. These might also be possible to use.
 
-[HC-05 Bluetooth (1.88 USD)](https://www.ebay.com/itm/HC-05-6-Pin-Wireless-Bluetooth-RF-Transceiver-Module-Serial-RS232-For-Arduino/232412681033?epid=2279729584&hash=item361ce01349:g:1ygAAOSwfIxZaIQ7). There are HC-06 versions too and I'm not sure if these are directly compatible.
+[HC-05 Bluetooth](https://www.ebay.com/itm/HC-05-Wireless-Bluetooth-RF-Transceiver-Module-serial-RS232-TTL-for-arduino-2020/383556896468?hash=item594dc5c6d4:g:ai8AAOSwCgld4IyU). There are HC-06 versions too and I'm not sure if these are directly compatible.
 
-[MPU-6050 gyro/accel (0.99 USD)](https://www.ebay.com/itm/MPU-6050-6-DOF-3-Axis-Accelerometer-Gyroscope-Sensor-Module-GY-521-for-Arduino/253770567385?epid=21020718351&hash=item3b15e78ed9%3Ag%3AWYcAAOSwxXRbVTz5&LH_BIN=1). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
+[MPU-6050 gyro/accel](https://www.ebay.com/itm/1PCS-MPU-6050-MPU6050-3-Axis-gyroscope-acce-lerometer-module-3V-5V-For-Arduino/392866192024?hash=item5b78a65a98:g:kmUAAOSwGYNfRMxo). There are numerous gyros that are based on other ICs than MPU-6050 and these are not compatible with the provided Arduino program in this repository.
 
-[Arduino Mini Pro 3.3V with Atmega328P (2.01 USD)](https://www.ebay.com/itm/NEW-Pro-Mini-ATMEGA328P-5V-16M-3-3V-8M-Optional-Arduino-PRO-mini-Compatible/192260205251?hash=item2cc399eac3:m:mH2cZSIMwsJq0brx-4Y9d2w). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V to get more battery options and better battery life.
+[Arduino Mini Pro 3.3V with Atmega328P](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=%22Arduino+Pro+Mini%22+3.3V+Atmega328P&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=Arduino+Mini+Pro+3.3V+Atmega328P). Note that older versions exist that do not have the same pin layout. Make sure it's a 3.3V version and not 5V to get more battery options and better battery life.
 
-[Five 350 Ohm strain gauges (2.86 USD)](https://www.ebay.com/itm/5pcs-BF350-High-Precision-Resistive-Pressure-Resistance-Steel-Strain-Gauge-FT/142553091264?hash=item2130d38cc0:g:hZwAAOSwFM1ZccZV:rk:3:pf:0). You will only need two, but I suggest to buy five because these cheap gauges are **extremely** brittle and may break. I recommend buying gauges that have thin wires pre-attached, because the torque that a thicker soldered-on wire can exert will snap off the soldering pad. Update: 120 ohm gauges should also work with no adjustments or modifications, though it has not been tested by me in practise.
+[Five 350 Ohm strain gauges](https://www.ebay.com/sch/i.html?_from=R40&_trksid=p2334524.m570.l1313&_nkw=350+Ohm+strain+gauge&_sacat=0&LH_TitleDesc=0&_osacat=0&_odkw=350+Ohm+strain+gauge). You will only need two, but I suggest to buy five because these cheap gauges are **extremely** brittle and may break. I recommend buying gauges that have thin wires pre-attached, because the torque that a thicker soldered-on wire can exert will snap off the soldering pad. Update: 120 ohm gauges should also work with no adjustments or modifications, though it has not been tested by me in practise.
 
-[FT232 to upload the Arduino program (1.78 USD)](https://www.ebay.com/itm/FT232RL-3-3V-5-5V-FTDI-USB-to-TTL-Serial-Adapter-Module-for-Arduino-Mini-Port/381374421597?epid=502148532&hash=item58cbafda5d:g:jk8AAOSwrklVMjIp). Many versions have a mini USB port instead of micro USB, just be aware if you don't have a mini USB cable around.
+[FT232 to upload the Arduino program](https://www.ebay.com/itm/FT232RL-FTDI-USB-2-0-to-TTL-Serial-Adapter-Module-for-Arduino-3-3-5V-New/123523746201?hash=item1cc296c999:g:370AAOSwi1lcBNlG). Many versions have a mini USB port instead of micro USB, just be aware if you don't have a mini USB cable around.
 
-[Four 10K 1% resistors (1.00 USD)](https://www.ebay.com/itm/100pcs-1-4w-Watt-10K-ohm-10Kohm-Metal-Film-Resistor-0-25W-1/371533041494?epid=502332054&hash=item5681184f56:g:EA8AAOSwoydWmLx9). Any other identical set of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
+[Four 10K 1% resistors](https://www.ebay.com/itm/100pcs-1-4W-0-25W-Precision-Metal-Film-Resistors-10K-Values-Assortment-Kit-Set/292676663668?hash=item4424e37974:g:-y8AAOSwAllbbk60). Any other identical set of precision resistors will also work, but they should be in the range 5K - 20K. A smaller resistance will increase the effects of variances in wire lengths and diameters. A larger resistance will make it more sensitive to moisture and current creep.
 
 You will also need a 3.6V LiIon or LiPo battery, or 3 NiMH batteries in series. The power meter uses 52 mA @ 3.6 V which is the minimum required voltage.
 
@@ -115,9 +115,11 @@ Using [Sigview](https://www.sigview.com/download.htm) you can easily plot a file
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/torque.png">
 
 ## Terminal
-If you download `Serial Bluetooth Terminal` from the Android store and connect to the powermeter, you can send the letter **c** to make it show live data:
+Download `Serial Bluetooth Terminal` from the Android store and connect to the powermeter.
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/screenshot.jpg" height="600">
+
+First send the letter **c** (lower case c) to make it show live data.
 
 Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
 
@@ -132,6 +134,8 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 **`ew` _a n_ _b1_ _b2_ _b3_...**: Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
+
+Before connecting it to the phone, type **C** (capital C) or just the power off and on to reset it.
 
 ## Advanced
 You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA. After programming it you need to recompile the Arduino project with the `//const int btrate = 38400;` line enabled in the `powermeter.ino` file.
