@@ -119,7 +119,7 @@ Download `Serial Bluetooth Terminal` from the Android store and connect to the p
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/screenshot.jpg" height="600">
 
-First send the letter **c** (lower case c) to make it show live data.
+First send the letter **c** (lower case c) to make it show live data (NOTE: If you later want to connect it to the phone, you need to send **C** (capital C) first).
 
 Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
 
@@ -134,8 +134,6 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 **`ew` _a n_ _b1_ _b2_ _b3_...**: Store _n_ user-given bytes of EPROM, starting at address _a_. Example: `er 0 3 111 222 123`. Don't use this feature unless you know what you're doing :)
 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
-
-Before connecting it to the phone, type **C** (capital C) or just the power off and on to reset it.
 
 ## Advanced
 You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA. After programming it you need to recompile the Arduino project with the `//const int btrate = 38400;` line enabled in the `powermeter.ino` file.
