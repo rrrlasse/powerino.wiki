@@ -123,7 +123,7 @@ First send the letter **c** (lower case c) to make it show live data (NOTE: If y
 
 Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
 
-**`s`**: Show Vcc voltage and temperature. Note that Vcc will be around 3.3 V until the battery/RAW pin goes below that.
+**`s`**: Show battery voltage and temperature.
 
 **`p` _y g_**: Put the Arduino in power saving sleep for _g_ milliseconds after having read the strain gauges. Limit reading the gyro to at most once every _y_ milliseconds. Example: `p 0 10` (which is default)
 
