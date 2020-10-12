@@ -119,7 +119,7 @@ Download `Serial Bluetooth Terminal` from the Android store and connect to the p
 
 <img src="https://github.com/rrrlasse/Powerino/blob/master/Photos/screenshot.jpg" height="600">
 
-First send the letter **c** (lower case c) to make it show live data (NOTE: If you later want to connect it to the phone, you need to send **C** (capital C) first).
+First send the letter **c** (lower case c) to make it show live data. NOTE: If you later want to connect it to the phone, turn the power off and on again to restore its defaults, else it might not be able to connect to the phone.
 
 Now send the string `p 0 1000` to make it output only once every second so that you can experiment:
 
