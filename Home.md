@@ -82,6 +82,8 @@ From your Android phone, download [this apk file](https://github.com/rrrlasse/Po
 
 [Older stable version, if above latest version has bugs](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug-old.apk)
 
+NOTE: If the app fails to connect, it might help to recompile and upload the Arduino program again, but with "bool command_mode = false;" in the beginning of the powermeter.ino file.
+
 Turn on the Powermeter and pair with it in the Bluetooth settings of your phone. Its name is most likely **HC-05** and if it asks for a pairing password, it's usually **1234**.
 
 ## Calibration
