@@ -4,6 +4,8 @@
 
 **Update 30. aug. 2018: Now with 56 samples/s. You need to update both the Android app and upload the new Arduino program**
 
+[Android app](https://github.com/rrrlasse/Powerino/raw/master/Android/app/build/outputs/apk/debug/app-debug.apk)
+
 ## Specifications
 * Strain gauge based left-only pedal arm power meter
 * Only Android phones are supported. Needs Android 4.1 or later, and even very small screen sizes are supported
@@ -130,7 +132,7 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 
 **`s`**: Show battery voltage and temperature.
 
-**`p` _y g_**: Put the Arduino in power saving sleep for _g_ milliseconds after having read the strain gauges. Limit reading the gyro to at most once every _y_ milliseconds. Example: `p 0 10` (which is default)
+**`p` _y g_**: Read the strain gauges each _g_ milliseconds and read the gyro (which senses pedal arm RPM) each _y_ milliseconds. Example: `p 0 10` (which is default). Higher frequencies increase power consumption.
 
 **`y` _n_**: When reading the gyro, read _n_ values and use the average to calculate RPM. Higher value increases precision but decreases sample rate. Example: `y 4` (which is default).
 
@@ -141,7 +143,7 @@ Now send the string `p 0 1000` to make it output only once every second so that 
 All settings are restored to defaults when power is turned off, except data written to EPROM.
 
 ## Advanced
-You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease power consumption to 35 mA. After programming it you need to recompile the Arduino project with the `//const int btrate = 38400;` line enabled in the `powermeter.ino` file.
+You can program the HC-05 Bluetooth module from its default baudrate of 9600 to 38400 which will both increase the sample rate to 100 / second and also decrease total power consumption from 52 to 35 mA. After programming it you need to recompile the Arduino project with the `//const int btrate = 38400;` line enabled in the `powermeter.ino` file.
 
 If you want to measure measure both pedal arms you will need a second HX-711 module; even though it is dual-channel, it takes some 100 ms to switch channel (you may poll it earlier but get random values until it has stabilized) which would decrease the sample rate too much.
 
@@ -149,7 +151,7 @@ If you want to measure measure both pedal arms you will need a second HX-711 mod
 
 If you want to contribute, here's a list of things that could be useful:
 ### Phone application
-* Making the file log output in a format compatible with all the pedaling/power analysis software that exists
+* Making the file log output in a format compatible with all the existing pedaling/power analysis software out there
 * The Java application is mostly on the "functional prototype" state. It uses lots of polling rather than events because I'm not very familiar with proper Android development. A rewrite might be needed.
 * Auto calibration at temperature changes (store table of zero points at different temperatures in EEPROM). The Arduino already sends ambient temperature to the app every 30 seconds (from the MPU-6050 temperature sensor).
 * iOS version (Android version should probably be re-structured first, to have a nice reference)
