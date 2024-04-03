@@ -55,7 +55,7 @@ Wire up everything like this:
 
 Other versions of the HX711 ADC have their OUT+ pin named E+, rightmost GND named E-, D0/RX named DT and CK/TC named SCK and their positions differ from the schematics.
 
-The connections between the gauges and HX711 must be soldered and go through continuous wires without any connectors or switches (the wires carry delicate millivolts). So if you want the power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that. The Android app supports that you can switch between two bikes.
+The connections between the gauges and HX711 must be soldered and go through continuous wires without any connectors or switches - the wires carry delicate millivolts that do not travel well across the surfaces of a switch or a connector. So if you want the power meter to be removable, glue to HX711 to the pedal arm and place a 4 wire connector after that. The Android app supports that you can switch between two bikes.
 
 It's important to connect the Vcc pin of the Bluetooth module to the RAW pin of the Arduino and not to the Vcc pin because the Vcc pin only provides 3.3 V which is too little for the required 3.6 V of the Bluetooth module.
 
